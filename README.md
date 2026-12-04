@@ -10,7 +10,7 @@
 {
   "devDependencies": {
     "@xiehaibin18/dsh-plugin-dev": "github:xiehaibin18/dsh-plugin-dev#COMMIT_SHA",
-    "react": "18.3.1"
+    "react": "19.3.1"
   }
 }
 ```
@@ -23,7 +23,7 @@ bun install
 pnpm install
 ```
 
-包的三个入口直接提供 TypeScript 源码，安装时无需运行构建脚本。预览和构建检查在 Bun 中运行，外观控件由预览的浏览器构建处理，并通过 peer dependency 共享插件开发环境的 React 18。
+包的三个入口直接提供 TypeScript 源码，安装时无需运行构建脚本。预览和构建检查在 Bun 中运行，外观控件由预览的浏览器构建处理，并通过 peer dependency 共享插件开发环境的 React 19。
 
 ## 预览启动
 
